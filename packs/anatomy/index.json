@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "license": "BodyParts3D (DBCLS) CC BY-SA 2.1 JP — see LICENSE.txt",
+ "cats": {},
+ "models": [
+  {
+   "id": "heart",
+   "n": "القلب",
+   "en": "Heart",
+   "cat": "med",
+   "sha": "7f335b58b41becf2b8c248e7100f1951a01c1ab7dec9988bd3cca5b01e8e56ec",
+   "kb": 1107
+  },
+  {
+   "id": "brain",
+   "n": "المخ",
+   "en": "Brain",
+   "cat": "med",
+   "sha": "665307a4e9fc2edbb4b898fd32cef4180c0c3a5c8d007a728d46c8ef321a8043",
+   "kb": 1724
+  },
+  {
+   "id": "lungs",
+   "n": "الرئتين",
+   "en": "Lungs",
+   "cat": "med",
+   "sha": "9074e6a6ea0550aad444927c26b44f45d4065851d998fd7072f552b2302d123a",
+   "kb": 940
+  },
+  {
+   "id": "liver",
+   "n": "الكبد والمرارة",
+   "en": "Liver",
+   "cat": "med",
+   "sha": "5d688d849dd5d8bfbccec0e22da2cc529c45fc6bcc8ed8854029ce39ac113161",
+   "kb": 329
+  },
+  {
+   "id": "kidneys",
+   "n": "الكلى",
+   "en": "Kidneys",
+   "cat": "med",
+   "sha": "47b30c930b2130f817e6a5050c1fd3da1fb52425c131e51e53e348318a927a83",
+   "kb": 487
+  },
+  {
+   "id": "stomach",
+   "n": "المعدة",
+   "en": "Stomach",
+   "cat": "med",
+   "sha": "f6d35292d8671614a65a1f5434111c3782ef15b3f9dd83e9a69601cea348c36e",
+   "kb": 242
+  },
+  {
+   "id": "intestines",
+   "n": "الأمعاء",
+   "en": "Intestines",
+   "cat": "med",
+   "sha": "a0b2e95c156e9a920b3f97e7d8ec155ac2090326baa9354bf625cea25fef15f3",
+   "kb": 1412
+  },
+  {
+   "id": "digestive",
+   "n": "الجهاز الهضمي",
+   "en": "Digestive system",
+   "cat": "med",
+   "sha": "e9671e13f4a1ae7821c36266ecc8211915f66f157832f3c9fe82963b6bab0243",
+   "kb": 1874
+  },
+  {
+   "id": "pancreas",
+   "n": "البنكرياس والطحال",
+   "en": "Pancreas & spleen",
+   "cat": "med",
+   "sha": "f0df6dac5f1fa9e58511c9e86f52d6bb545840b073a467c773d36492c618e857",
+   "kb": 515
+  },
+  {
+   "id": "urinary",
+   "n": "الجهاز البولي",
+   "en": "Urinary system",
+   "cat": "med",
+   "sha": "429863c4fad2bc0d83735d4bd3a02fb075638f3253f9d594fb4c05b114ce1742",
+   "kb": 625
+  },
+  {
+   "id": "torso",
+   "n": "الجسم والأعضاء (شفاف)",
+   "en": "Torso & organs",
+   "cat": "med",
+   "sha": "6e6c179054ab3cc0cc8052e9cfc061f4cfa2e9a7530a14648275efbebb128567",
+   "kb": 2498
+  },
+  {
+   "id": "eye",
+   "n": "العين",
+   "en": "Eye",
+   "cat": "med",
+   "sha": "b468fa05764ceeda4b731dd181f80c7a7aedf55ff303a210c30f7fb2e214b072",
+   "kb": 1243
+  },
+  {
+   "id": "head",
+   "n": "الرأس والوش",
+   "en": "Head",
+   "cat": "med",
+   "sha": "333de31a5d7182bd782ceece355ebf9a809e65b1db4b43e02e0881a9b79b1845",
+   "kb": 936
+  },
+  {
+   "id": "hand",
+   "n": "اليد",
+   "en": "Hand",
+   "cat": "med",
+   "sha": "0a3cce9ca88d19ecfbca758acfb04cca6d03d6da8a9baa51968127bcf987a0ad",
+   "kb": 627
+  },
+  {
+   "id": "teeth",
+   "n": "طقم الأسنان",
+   "en": "Teeth",
+   "cat": "med",
+   "sha": "2b131461faeffb228bfdbbf6c635d81acab2a8ec4a1c8d5c20d3b26ba4bd7e9d",
+   "kb": 784
+  },
+  {
+   "id": "skull",
+   "n": "الجمجمة",
+   "en": "Skull",
+   "cat": "med",
+   "sha": "70b506068d718098dc21793240e763b6ab2d2fae83978e665c647760fb3e0fd3",
+   "kb": 1722
+  },
+  {
+   "id": "skeleton",
+   "n": "الهيكل العظمي",
+   "en": "Skeleton",
+   "cat": "med",
+   "sha": "1aefb87daad31cf8e1e2756273b9bbd98db79e3f74ba8a6e90214fca65f1083c",
+   "kb": 3375
+  },
+  {
+   "id": "spine",
+   "n": "العمود الفقري",
+   "en": "Spine",
+   "cat": "med",
+   "sha": "f2c7e031144387bc6ae9b088d26c8238adde6a4e8683c136ba4e72935aa38a26",
+   "kb": 1722
+  },
+  {
+   "id": "ribcage",
+   "n": "القفص الصدري",
+   "en": "Rib cage",
+   "cat": "med",
+   "sha": "670ca83cd6c41ab47661ff42b81124c9d26c3e02f7e986af811d4d271b2002e9",
+   "kb": 1412
+  },
+  {
+   "id": "pelvis",
+   "n": "الحوض",
+   "en": "Pelvis",
+   "cat": "med",
+   "sha": "7fedeaaa2647ca6160a488587b59efa04a815171af412b4728c8efa29fe6cf67",
+   "kb": 782
+  },
+  {
+   "id": "handbones",
+   "n": "عظام اليد",
+   "en": "Hand bones",
+   "cat": "med",
+   "sha": "933120aafacebe07e6304b73941cb943306b1e73a75697541d8886eed4759714",
+   "kb": 568
+  }
+ ]
+}
