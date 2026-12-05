@@ -1,0 +1,6 @@
+ENP — «تشريح واقعي» (3D anatomy models)
+The anatomy models are made from BodyParts3D, (c) The Database Center for Life Science (DBCLS),
+licensed under Creative Commons Attribution-Share Alike 2.1 Japan (CC BY-SA 2.1 JP):
+http://lifesciencedb.jp/bp3d/  ·  https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+The GLB files ENP downloads (packs/anatomy/*.glb) are derived from it (cleaned, reduced, coloured) and are
+shared under the same licence. The eye model is ENP's own.
