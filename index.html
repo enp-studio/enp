@@ -327,6 +327,9 @@ footer a{text-decoration:none;color:#d9c9c6}
 @media(max-width:980px){.apps{grid-template-columns:1fr}}
 
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}html{scroll-behavior:auto}}
+
+/* mobile pricing fix: the countdown no longer spills off the screen or jumps */
+@media(max-width:520px){.cdbar{padding:14px 12px;gap:12px}.cdbar>div:first-child{width:100%}.clock{width:100%;gap:4px;justify-content:space-between}.clock div{min-width:0;flex:1 1 0;padding:8px 2px 5px}.clock b{font-size:clamp(22px,7.5vw,30px)}.clock i{font-size:18px;flex:0 0 auto}.clock span{font-size:11px}.gift{padding:14px;gap:10px}.gift .hg{font-size:28px;flex:0 0 auto}}
 </style>
 </head>
 <body>
@@ -423,7 +426,7 @@ footer a{text-decoration:none;color:#d9c9c6}
  <div class="cdbar rv" id="cdbar"><div><h3>العرض بيخلص <em>31 ديسمبر</em> الساعة 12 بالليل</h3><p>بعدها الأسعار بترجع لأصلها.</p></div>
   <div class="clock" id="clock" aria-label="الوقت الباقي على العرض"><div><b id="cd">00</b><span>يوم</span></div><i>:</i><div><b id="ch">00</b><span>ساعة</span></div><i>:</i><div><b id="cm">00</b><span>دقيقة</span></div><i>:</i><div><b id="cs">00</b><span>ثانية</span></div></div></div>
  <div class="plans rv" id="plans"></div>
- <div class="gift rv"><span class="hg">𓆣</span><p><b>هدية لكل مشترك:</b> باك 353 مؤثر صوتي أصلي من فريق ENP — ووش، بوب، UI، إمباكت، رايزر، جليتش، هوك وفولي. WAV بجودة 24-bit، تستخدمه في أي فيديو.</p></div>
+ <div class="gift rv"><span class="hg">𓆣</span><p><b>هدية لكل مشترك:</b> باقة ساوند إيفيكتس أصلية من فريق ENP — ووش، بوب، UI، إمباكت، رايزر، جليتش، هوك وفولي. WAV بجودة 24-bit، تستخدمه في أي فيديو.</p></div>
  <p class="payhow rv" id="payhow"></p>
 </div></section>
 
