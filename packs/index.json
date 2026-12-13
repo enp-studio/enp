@@ -17,7 +17,34 @@
    "file": "packs/scenes-studio1.js",
    "sha256": "0df1cde785d9cb194b873b7304a6b771a20c3bac8e7d810d6ffc62bc7009661c",
    "min": "2.9.13"
+  },
+  {
+   "id": "scenes-trend1",
+   "kind": "scenes",
+   "title": "ترندات الموشن (10 مشاهد)",
+   "v": 1,
+   "file": "packs/scenes-trend1.js",
+   "sha256": "104fe3bbcc1d7c1ff7775683dd29ccbe543ba23be09398fde7d6baabc20f8a19",
+   "min": "2.9.13"
+  },
+  {
+   "id": "scenes-paper2",
+   "kind": "scenes",
+   "title": "أشكال جديدة للورقة الطايرة",
+   "v": 1,
+   "file": "packs/scenes-paper2.js",
+   "sha256": "46ce122132e4ae924e6ca04fcdf19299f4f6f58c0b69ef867830513d45c74738",
+   "min": "2.9.13"
+  },
+  {
+   "id": "trans-pixflow1",
+   "kind": "transitions",
+   "title": "انتقالات بيكسل فلو",
+   "v": 1,
+   "file": "packs/trans-pixflow1.js",
+   "sha256": "98b5c11ce676f14b280b57bb28e90863c64a0dcdc6f24a6cf80c0fd9be62b266",
+   "min": "2.9.20"
   }
  ],
- "updated": "2026-12-07T12:04:50.236Z"
+ "updated": "2026-12-13T08:30:07.643Z"
 }
