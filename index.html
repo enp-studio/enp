@@ -336,7 +336,7 @@ footer a{text-decoration:none;color:#d9c9c6}
 .dlnote{margin-top:16px;text-align:center;color:var(--mute);font-size:15px}
 @media(max-width:980px){.apps{grid-template-columns:1fr}}
 
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}html{scroll-behavior:auto}}
+
 
 /* mobile pricing fix: the countdown no longer spills off the screen or jumps */
 @media(max-width:520px){.cdbar{padding:14px 12px;gap:12px}.cdbar>div:first-child{width:100%}.clock{width:100%;gap:4px;justify-content:space-between}.clock div{min-width:0;flex:1 1 0;padding:8px 2px 5px}.clock b{font-size:clamp(22px,7.5vw,30px)}.clock i{font-size:18px;flex:0 0 auto}.clock span{font-size:11px}.gift{padding:14px;gap:10px}.gift .hg{font-size:28px;flex:0 0 auto}}
@@ -380,7 +380,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap}
 footer .tmk{flex-basis:100%;font-size:12.5px;color:#6f6365;direction:ltr;text-align:left}
 @media(min-width:761px){.qdl{top:50%;left:auto;inset-inline-start:max(6vw,24px);transform:translateY(-50%);align-items:flex-start;text-align:start}.qdl.off{transform:translate(0,-46%)}}
 @media(max-width:760px){.qdl{top:64px;width:92vw}.qdl .big{width:100%}#adobe .ad{grid-template-columns:1fr;text-align:center}#adobe .seal{margin:auto}#adobe li{text-align:right}}
-@media(prefers-reduced-motion:reduce){#snow{display:none}}
+
 
 /* round 2 (Dec 2026) */
 .idol.num{font:700 40px/1 "Reem Kufi";color:var(--gold)}
@@ -612,7 +612,7 @@ const FAQ=[
 const WA='https://wa.me/message/SCV6C6JVGL4GB1',GUM='https://enptool.gumroad.com/l/enp-pro-plan';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RM=false; /* full motion for everyone: scroll reveals, orbit and snow are part of the experience */
 $$('.tcount').forEach(e=>e.textContent=TOOLS.length);
   /* ================= tool previews: one small looping demo per tool (drawn live, nothing to download) ================= */
   function clp(v, a, b) { return v < a ? a : v > b ? b : v; }
@@ -1141,7 +1141,7 @@ requestAnimationFrame(frame);
 #pcM .eyes{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 30px 6px #ff3b6b55;animation:pcE 2.4s ease-in-out infinite;pointer-events:none}
 @keyframes pcE{50%{box-shadow:0 0 44px 12px #ff3b6b88}}
 @media (max-width:560px){#pcB{inset-inline-start:14px;bottom:14px}#pcB .av{width:62px;height:62px}#pcM h4{font-size:22px}#pcM .av{width:70px;height:70px}}
-@media (prefers-reduced-motion:reduce){#pcB *,#pcM *{animation:none!important}}
+
 
 /* round 2: bigger avatar on top, face changes with every move */
 #pcM .top{flex-direction:column;text-align:center;gap:10px}
@@ -1217,8 +1217,8 @@ A.addEventListener('click',()=>{clearInterval(ringT);setFace('happy');M.classLis
  var x=cv.getContext('2d'),D=Math.min(2,devicePixelRatio||1),F=[],on=localStorage.getItem('enp_snow')!=='0',W,H,wind=0;
  function sz(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D}
  sz();addEventListener('resize',sz);
- var N=Math.round(Math.min(90,W/16));
- for(var i=0;i<N;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.5,v:Math.random()*.5+.25,a:Math.random()*6.28,o:Math.random()*.5+.25});
+ var N=Math.round(Math.min(110,W/13));
+ for(var i=0;i<N;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.6,v:Math.random()*.5+.25,a:Math.random()*6.28,o:Math.random()*.45+.35,s:Math.random()<.35?Math.random()*4+4:0,rt:Math.random()*6.28,rv:(Math.random()-.5)*.02});
  function set(v){on=v;btn.setAttribute('aria-pressed',v);localStorage.setItem('enp_snow',v?'1':'0');if(!v)x.clearRect(0,0,cv.width,cv.height)}
  btn.onclick=function(){set(!on)};set(on);
  var last=performance.now();
@@ -1227,7 +1227,7 @@ A.addEventListener('click',()=>{clearInterval(ringT);setFace('happy');M.classLis
   x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);
   for(var i=0;i<F.length;i++){var f=F[i];f.a+=.01*dt;f.y+=f.v*dt;f.x+=(wind*.9+Math.sin(f.a)*.3)*f.v*dt;
    if(f.y>H+5){f.y=-5;f.x=Math.random()*W}if(f.x>W+5)f.x=-5;if(f.x<-5)f.x=W+5;
-   x.globalAlpha=f.o;x.fillStyle='#f1f5ff';x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()}
+   x.globalAlpha=f.o;if(f.s){f.rt+=f.rv*dt;x.save();x.translate(f.x,f.y);x.rotate(f.rt);x.strokeStyle='#eef4ff';x.lineWidth=1;x.lineCap='round';x.beginPath();for(var k=0;k<6;k++){var c=Math.cos(k*1.0472),d=Math.sin(k*1.0472),L=f.s;x.moveTo(0,0);x.lineTo(c*L,d*L);x.moveTo(c*L*.55,d*L*.55);x.lineTo(c*L*.55+Math.cos(k*1.0472+.8)*L*.3,d*L*.55+Math.sin(k*1.0472+.8)*L*.3);x.moveTo(c*L*.55,d*L*.55);x.lineTo(c*L*.55+Math.cos(k*1.0472-.8)*L*.3,d*L*.55+Math.sin(k*1.0472-.8)*L*.3)}x.stroke();x.restore()}else{x.fillStyle='#f1f5ff';x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()}}
  }
  requestAnimationFrame(tick);
 })();
