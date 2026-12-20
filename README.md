@@ -2,4 +2,4 @@
 
 Editing power tools for Adobe Premiere Pro.
 
-Download: https://enp-studio.github.io/enp/
+Download: https://enptool.com/

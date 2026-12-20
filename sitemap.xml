@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://enp-studio.github.io/enp/</loc>
+    <loc>https://enptool.com/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://enp-studio.github.io/enp/privacy.html</loc>
+    <loc>https://enptool.com/privacy.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://enp-studio.github.io/enp/terms.html</loc>
+    <loc>https://enptool.com/terms.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
