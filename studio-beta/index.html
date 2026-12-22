@@ -27,13 +27,17 @@ img.h{width:100%;max-width:470px;justify-self:center}
 var B='https://raw.githubusercontent.com/enp-studio/enp/studio-beta/',N=4,T=145579137,H='5ca825bd077ab389cdc097966e53143e4b54b88899a696546207ccf4f02ef6eb',NAME='ENP-Studio-Beta-Setup.exe';
 var b=document.getElementById('b'),m=document.getElementById('m'),bar=document.querySelector('.bar'),i=bar.firstChild;
 if(!/Windows/i.test(navigator.userAgent)){m.textContent='البرنامج لويندوز بس. افتح اللينك ده من كمبيوتر ويندوز.';b.disabled=true}
-var parts=[];
-async function part(n,got){for(var k=0;;k++){try{var r=await fetch(B+'setup.'+n);if(!r.ok)throw Error(r.status);var rd=r.body.getReader(),a=[],s=0;for(;;){var x=await rd.read();if(x.done)break;a.push(x.value);s+=x.value.length;show(got+s)}return{b:new Blob(a),s:s}}catch(e){if(k>2)throw e;await new Promise(function(z){setTimeout(z,1500)})}}}
-function show(g){var p=Math.min(100,Math.floor(g/T*100));i.style.width=p+'%';m.textContent='بينزل… '+p+'%  سيب الصفحة مفتوحة.'}
-b.onclick=async function(){b.disabled=true;bar.style.display='block';try{var got=0;for(var n=0;n<N;n++){if(!parts[n])parts[n]=await part(n,got);got+=parts[n].s}
-var f=new Blob(parts.map(function(p){return p.b}),{type:'application/octet-stream'});m.textContent='بتأكد إن الملف سليم…';
+var P=37e6,C=4e6,jobs=[],best=0;
+for(var o=0;o<T;o+=C)for(var x=o,e=Math.min(T,o+C);x<e;){var n=Math.floor(x/P),y=Math.min(e,(n+1)*P);jobs.push({n:n,a:x-n*P,z:y-n*P-1,b:[],s:0});x=y}
+function show(){var g=jobs.reduce(function(q,j){return q+j.s},0),p=Math.min(100,Math.floor(g/T*100));i.style.width=p+'%';m.textContent='بينزل… '+p+'%  سيب الصفحة مفتوحة.'}
+/* كل حتة بتكمل من مكانها، ولو اتصال علّق أو بطيء قوي عن الباقي بنفتح غيره */
+async function get(j){var L=j.z-j.a+1;for(var k=0,bad=0;j.s<L;k++){var ac=new AbortController(),t0=Date.now(),s0=j.s,last=t0,cut=0,w=setInterval(function(){var t=Date.now(),v=(j.s-s0)/(t-t0);if(t-last>15000||(k<5&&t-t0>3500&&v<best*.15)){cut=1;ac.abort()}},500);
+try{var r=await fetch(B+'setup.'+j.n+(k?'?r='+Date.now():''),{headers:{Range:'bytes='+(j.a+j.s)+'-'+j.z},signal:ac.signal});if(r.status!==206)throw Error(r.status);var rd=r.body.getReader();for(;;){var q=await rd.read();if(q.done)break;j.b.push(q.value);j.s+=q.value.length;last=Date.now();show()}best=Math.max(best,(j.s-s0)/Math.max(300,Date.now()-t0))}
+catch(e){if(!cut||j.s===s0)bad++;if(bad>5)throw e;if(!cut)await new Promise(function(z){setTimeout(z,1500)})}finally{clearInterval(w)}}}
+b.onclick=async function(){b.disabled=true;bar.style.display='block';show();try{var at=0,run=async function(){while(at<jobs.length)await get(jobs[at++])};await Promise.all([run(),run(),run()]);
+var f=new Blob([].concat.apply([],jobs.map(function(j){return j.b})),{type:'application/octet-stream'});m.textContent='بتأكد إن الملف سليم…';
 var d=new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer())),h=Array.from(d,function(x){return x.toString(16).padStart(2,'0')}).join('');
-if(h!==H){parts=[];throw Error('hash')}
+if(h!==H){jobs.forEach(function(j){j.b=[];j.s=0});throw Error('hash')}
 var l=document.createElement('a');l.href=URL.createObjectURL(f);l.download=NAME;document.body.append(l);l.click();m.textContent='الملف نزل ✓ هتلاقيه في التنزيلات (Downloads).'}
 catch(e){m.textContent='التحميل وقف. اتأكد من النت ودوس تاني، وهيكمل من مكانه.'}b.disabled=false}
 })();
