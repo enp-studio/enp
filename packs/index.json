@@ -49,7 +49,18 @@
    "sha256": "98b5c11ce676f14b280b57bb28e90863c64a0dcdc6f24a6cf80c0fd9be62b266",
    "min": "2.9.20",
    "sig": "MEUCIBUsEWAiBRkk67ucDlcLfC9SghA7Rep2SKJT4cDXLy3TAiEA9ahpXKo03jWTAPhXDGDnO6gmyTWWzcfLsuOIj78CIec="
+  },
+  {
+   "id": "fix-2922-server",
+   "kind": "fix",
+   "title": "تسجيل الدخول على الشبكات اللي بتقفل عنوان السيرفر",
+   "v": 1,
+   "file": "packs/fix-2922-server.js",
+   "sha256": "672e84b10f3a032a14197f84064f9be20e021b610a9a251745f8c0f85677ae04",
+   "min": "2.9.22",
+   "max": "2.9.22",
+   "sig": "MEQCIHkUfR8LWJxaUXr/xADvJDOGfp7Tozya1ugzWWFOTw5ZAiBi+puZ4xBubXuNlqBmOh8psMhA2DULmilLRuLwhIcM2Q=="
   }
  ],
- "updated": "2026-12-22T08:16:14.094Z"
+ "updated": "2026-12-23T06:28:24.132Z"
 }
