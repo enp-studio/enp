@@ -60,7 +60,29 @@
    "min": "2.9.22",
    "max": "2.9.22",
    "sig": "MEQCIHkUfR8LWJxaUXr/xADvJDOGfp7Tozya1ugzWWFOTw5ZAiBi+puZ4xBubXuNlqBmOh8psMhA2DULmilLRuLwhIcM2Q=="
+  },
+  {
+   "id": "fix-2922-caption-sound",
+   "kind": "fix",
+   "title": "الكابشن بيلاقي صوتك لوحده",
+   "v": 1,
+   "file": "packs/fix-2922-caption-sound.js",
+   "sha256": "ca9aea971e0207bda81741c2091cc980f86df9e2c3247b8d9ef24855ec03bd23",
+   "min": "2.9.22",
+   "max": "2.9.22",
+   "sig": "MEYCIQDk0HgCSKFZOPMLnSaC2VqurU3aQYysCqyHBxzauxHmtwIhANUrAFMdbqGYQolnnmjbsGzWdirGPjwrYjnmqv5UKto9"
+  },
+  {
+   "id": "fix-2922-mogrt-cards",
+   "kind": "fix",
+   "title": "قوالب الموجرت بشكلها الحقيقي في المكتبة",
+   "v": 1,
+   "file": "packs/fix-2922-mogrt-cards.js",
+   "sha256": "c0ccc46cc68db6edc1ca4c18f88893b0ecfb3f1e2d164f0547551367df8d0fde",
+   "min": "2.9.22",
+   "max": "2.9.22",
+   "sig": "MEYCIQC1vl7SAYuj+YMAQcVngSGxJ151Gwaopr09urY1fI5YiwIhAPLZWRQ2yfeFEYpmb/qumY14ZLFPQV+DDYbHkrA4GE3o"
   }
  ],
- "updated": "2026-12-23T06:28:24.132Z"
+ "updated": "2026-12-24T10:38:40.773Z"
 }
