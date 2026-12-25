@@ -82,7 +82,18 @@
    "min": "2.9.22",
    "max": "2.9.22",
    "sig": "MEYCIQC1vl7SAYuj+YMAQcVngSGxJ151Gwaopr09urY1fI5YiwIhAPLZWRQ2yfeFEYpmb/qumY14ZLFPQV+DDYbHkrA4GE3o"
+  },
+  {
+   "id": "scenes-podcast1",
+   "kind": "scenes",
+   "title": "بودكاست ومقابلات (10 مشاهد)",
+   "v": 1,
+   "file": "packs/scenes-podcast1.js",
+   "sha256": "485a535d69b00358a11123f0b5496bd9a262843f55fd260819f2929e17990657",
+   "min": "2.9.22",
+   "max": "2.9.23",
+   "sig": "MEQCICANeiegAcUzvpYe1rTzBzg3Y1WZDvwN8Ne0L+Kvtr/pAiBZBXd+Mahmq+G96Uk8xn428pT4vScdNWw1Rs+viF2hbg=="
   }
  ],
- "updated": "2026-12-24T10:38:40.773Z"
+ "updated": "2026-12-25T11:30:20.140Z"
 }
