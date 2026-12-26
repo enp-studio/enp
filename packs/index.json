@@ -93,7 +93,18 @@
    "min": "2.9.22",
    "max": "2.9.23",
    "sig": "MEQCICANeiegAcUzvpYe1rTzBzg3Y1WZDvwN8Ne0L+Kvtr/pAiBZBXd+Mahmq+G96Uk8xn428pT4vScdNWw1Rs+viF2hbg=="
+  },
+  {
+   "id": "fix-2923-scene-edit",
+   "kind": "fix",
+   "title": "المشاهد الجاهزة بتفتح على التعديل على طول",
+   "v": 1,
+   "file": "packs/fix-2923-scene-edit.js",
+   "sha256": "affb97eaff99ff16500c3a0a1d655c5b994bdeb01479a10bad9910f06bbffe3f",
+   "min": "2.9.22",
+   "max": "2.9.23",
+   "sig": "MEUCIQDjoHnWkLaD/tf7TALqzrCwrNC03vKVxoyEVjPU3/zWkQIgcA+vnbhzA0hRdsY/rEpjQmfqZ3EQ1GvEromTXKsvj48="
   }
  ],
- "updated": "2026-12-25T11:30:20.140Z"
+ "updated": "2026-12-26T14:15:43.410Z"
 }
