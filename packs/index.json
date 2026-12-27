@@ -104,7 +104,18 @@
    "min": "2.9.22",
    "max": "2.9.23",
    "sig": "MEUCIQDjoHnWkLaD/tf7TALqzrCwrNC03vKVxoyEVjPU3/zWkQIgcA+vnbhzA0hRdsY/rEpjQmfqZ3EQ1GvEromTXKsvj48="
+  },
+  {
+   "id": "fix-2923-preview-size",
+   "kind": "fix",
+   "title": "المعاينة مبتختفيش مع لفة الماوس",
+   "v": 1,
+   "file": "packs/fix-2923-preview-size.js",
+   "sha256": "6721ccf4d61aa5d3e25a23e2da9b00c5e1c1b7aa8e00d1471c361c6a07437925",
+   "min": "2.9.22",
+   "max": "2.9.23",
+   "sig": "MEYCIQCXz/+c8FgrUzr6GHT1PPizVxl/QHyq1J1uKMJWGoGUZwIhAKLX+DUnTAh07kpDQuA9exWXsT2Y80q5Khn0uFSa6tjB"
   }
  ],
- "updated": "2026-12-26T14:15:43.410Z"
+ "updated": "2026-12-27T06:41:24.173Z"
 }
